@@ -1,168 +1,635 @@
-DUNA homestay
-Phòng & Bảng giá Tiện ích Đặt phòng Liên hệ
-0329.685.286 Đặt phòng ngay
-￼
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Duna Homestay Đà Nẵng — Check-in tự động 24/7, phòng bồn tắm, máy chiếu Netflix, combo theo giờ/ngày/đêm tại CS1 Thanh Khê & CS2 Hải Châu." />
+  <title>Duna Homestay Đà Nẵng — Không Gian Nghỉ Dưỡng Chill 24/7</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Playfair Display & Be Vietnam Pro -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
 
-Hệ thống 2 cơ sở trung tâm Đà Nẵng • CS3 sắp ra mắt
-Không gian nghỉ dưỡng chill giữa lòng Đà Nẵng – Check-in tự động 24/7
-Phòng bồn tắm sang trọng, đèn LED neon chill, máy chiếu Netflix màn lớn & bếp riêng tiện nghi. Linh hoạt combo theo giờ, ngày và đêm.
-Hotline: 0329.685.286 – 0867.645.675
-Xem phòng & Bảng giá Gọi ngay: 0329.685.286
-Google Maps Facebook
-Hệ thống phòng nghỉ
-Chọn cơ sở & Không gian yêu thích
-Bấm chuyển tab bên dưới để lọc nhanh theo từng cơ sở. Giờ thêm ngoài combo đồng giá 70k/1h.
-Tất cả phòng (11) CS1: 96 Phạm Văn Nghị, Thanh Khê CS2: 24 Thanh Hải, Hải Châu
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Be Vietnam Pro"', 'sans-serif'],
+            serif: ['"Playfair Display"', 'serif'],
+          },
+          colors: {
+            duna: {
+              cream: '#FDF8F3',
+              sand: '#F3EAE0',
+              taupe: '#8C7A6B',
+              dark: '#4A3F35',
+              accent: '#B86B4B',
+              accentHover: '#9E583B',
+              border: '#E5D9CD',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #FDF8F3;
+      color: #4A3F35;
+    }
+    .fade-in {
+      animation: fadeIn 0.3s ease-in-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-duna-accent selection:text-white">
 
+  <!-- ===================== STICKY HEADER ===================== -->
+  <header class="sticky top-0 z-40 bg-duna-cream/95 backdrop-blur-md border-b border-duna-border">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <a href="#" class="flex items-baseline gap-1.5 group">
+          <span class="font-sans text-2xl sm:text-3xl font-extrabold tracking-tight text-duna-dark group-hover:text-duna-accent transition">DUNA</span>
+          <span class="font-serif italic text-lg sm:text-xl font-medium text-duna-accent -ml-0.5">homestay</span>
+        </a>
 
-Cơ sở 3: Đang cập nhật
-Không gian mới của Duna Homestay sắp hoàn thiện. Liên hệ hotline để được tư vấn thêm.
-Gọi tư vấn: 0867.645.675 →
-Minh bạch & Rõ ràng
-Bảng giá chi tiết theo Combo
-CS1 • 96 Phạm Văn Nghị
-Nhóm STAR & CLOUD
-Combo
-T2–T5
-T6,7,CN
-Lễ
-Combo 2H
-200k
-220k
-270k
-Combo 3H
-250k
-280k
-330k
-Combo 5H
-330k
-370k
-420k
-Ngày (9 tiếng)
-430k
-450k
-550k
-Đêm (12 tiếng)
-430k
-450k
-550k
-Phụ thu giờ thêm: 70k/1h
-CS1 • 96 Phạm Văn Nghị
-MOON, MOUNTAIN & SKY
-Combo
-T2–T5
-T6,7,CN
-Lễ
-Combo 2H
-190k
-220k
-270k
-Combo 3H
-230k
-260k
-310k
-Combo 5H
-300k
-330k
-380k
-Ngày (9 tiếng)
-400k
-430k
-530k
-Đêm (12 tiếng)
-370k
-420k
-520k
-Phụ thu giờ thêm: 70k/1h
-CS2 • 24 Thanh Hải, Hải Châu
-6 Phòng (P.201 – P.303)
-Combo
-T2–T5
-T6,7,CN
-Lễ
-Combo 2H
-200k
-220k
-270k
-Combo 3H
-250k
-280k
-330k
-Combo 5H
-330k
-370k
-420k
-Ngày (9 tiếng)
-420k
-450k
-550k
-Đêm (12 tiếng)
-390k
-430k
-530k
-Phụ thu giờ thêm: 70k/1h
-Trải nghiệm trọn vẹn
-Tiện ích nổi bật tại Duna
+        <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-duna-dark/80">
+          <a href="#danh-sach-phong" class="hover:text-duna-accent transition">Phòng &amp; Bảng giá</a>
+          <a href="#tien-ich" class="hover:text-duna-accent transition">Tiện ích</a>
+          <a href="#dat-phong" class="hover:text-duna-accent transition">Đặt phòng</a>
+          <a href="#lien-he" class="hover:text-duna-accent transition">Liên hệ</a>
+        </nav>
 
-Netflix & Máy chiếu
-Xem phim chill màn lớn sắc nét
+        <div class="flex items-center gap-2 sm:gap-3">
+          <a href="tel:0329685286" class="hidden sm:inline-flex items-center gap-1.5 text-sm font-bold text-duna-dark hover:text-duna-accent transition px-2">
+            0329.685.286
+          </a>
+          <a href="#dat-phong" class="bg-duna-dark hover:bg-duna-accent text-white text-xs sm:text-sm font-semibold px-4 sm:px-5 py-2.5 rounded-full shadow-sm transition active:scale-95">
+            Đặt phòng ngay
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
 
-Check-in tự động 24/7
-Riêng tư, chủ động giờ nhận phòng
+  <!-- ===================== HERO SECTION ===================== -->
+  <section class="relative min-h-[72vh] flex items-center justify-center overflow-hidden">
+    <img
+      src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1600&q=80"
+      onerror="this.src='https://placehold.co/1600x900/4A3F35/FDF8F3?text=DUNA+Homestay+Da+Nang'"
+      alt="Không gian ấm áp tại Duna Homestay Đà Nẵng"
+      class="absolute inset-0 w-full h-full object-cover"
+    />
+    <div class="absolute inset-0 bg-gradient-to-b from-[#3A3129]/75 via-[#4A3F35]/65 to-[#3A3129]/85"></div>
 
-WiFi mạnh
-Tốc độ cao, làm việc & giải trí mượt
+    <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 text-center text-duna-cream py-14">
+      <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/25 text-xs sm:text-sm font-medium px-4 py-1.5 rounded-full mb-5">
+        <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+        Hệ thống 2 cơ sở trung tâm Đà Nẵng • CS3 sắp ra mắt
+      </div>
 
-Nước uống miễn phí
-Chuẩn bị sẵn chu đáo trong phòng
+      <h1 class="font-serif text-3xl sm:text-5xl lg:text-[52px] font-bold leading-tight tracking-tight drop-shadow-sm">
+        Không gian nghỉ dưỡng chill giữa lòng Đà Nẵng – <span class="italic text-[#F3D5C1]">Check-in tự động 24/7</span>
+      </h1>
 
-Dọn phòng hằng ngày
-Luôn sạch sẽ, thơm tho như mới
+      <p class="mt-4 text-sm sm:text-lg text-[#F3EAE0] max-w-2xl mx-auto leading-relaxed">
+        Phòng bồn tắm sang trọng, đèn LED neon chill, máy chiếu Netflix màn lớn &amp; bếp riêng tiện nghi. Linh hoạt combo theo giờ, ngày và đêm.
+      </p>
 
-Máy lạnh
-Làm mát nhanh, êm ái cả ngày
+      <div class="mt-5 flex flex-wrap items-center justify-center gap-2 text-sm sm:text-base font-semibold text-[#F3D5C1]">
+        <span>Hotline:</span>
+        <a href="tel:0329685286" class="underline decoration-duna-accent underline-offset-4 hover:text-white transition">0329.685.286</a>
+        <span>–</span>
+        <a href="tel:0867645675" class="underline decoration-duna-accent underline-offset-4 hover:text-white transition">0867.645.675</a>
+      </div>
 
-Bếp riêng tiện nghi & Chỗ đậu xe miễn phí
-Trang bị sẵn tại Cơ sở 2 (24 Thanh Hải, Hải Châu) — cực tiện cho khách ở ngày/đêm.
-Kiểm tra phòng trống nhanh
-Đặt phòng tại Duna Homestay
-Điền thông tin để tạo nhanh mẫu tin nhắn chuẩn, gửi ngay qua Fanpage hoặc Zalo của Duna.
-Chọn cơ sở *
-              CS1: 96 Phạm Văn Nghị, Thanh Khê
-              CS2: 24 Thanh Hải, Hải Châu
-            
-Chọn phòng *
-Loại combo *
-              Combo 2H
-              Combo 3H
-              Combo 5H
-              Combo Ngày (9 tiếng)
-              Combo Đêm (12 tiếng)
-            
-Số người *
-Ngày & giờ Check-in *
-Ngày & giờ Check-out *
-Gửi yêu cầu đặt phòng
-Đã tạo yêu cầu đặt phòng thành công!
-Bạn bấm nút Sao chép tin nhắn bên dưới rồi dán gửi vào Fanpage/Zalo của Duna để kiểm tra phòng trống nhanh nhất nhé:
-Sao chép tin nhắn gửi Fanpage/Zalo ✓ Đã sao chép!
+      <div class="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3">
+        <a href="#danh-sach-phong" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-duna-accent hover:bg-duna-accentHover text-white font-bold px-7 py-3.5 rounded-full shadow-lg transition active:scale-95">
+          Xem phòng &amp; Bảng giá
+        </a>
+        <a href="tel:0329685286" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 backdrop-blur-sm border border-white/35 text-white font-semibold px-7 py-3.5 rounded-full transition active:scale-95">
+          Gọi ngay: 0329.685.286
+        </a>
+      </div>
+    </div>
+  </section>
 
-✕
-Combo
-T2–T5
-T6,7,CN
-Lễ
+  <!-- ===================== COMPACT ROOMS & PRICE TABLES ===================== -->
+  <section id="danh-sach-phong" class="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-7">
+      <span class="text-duna-accent font-bold text-xs uppercase tracking-widest">Hệ thống phòng nghỉ</span>
+      <h2 class="mt-1 font-serif text-2xl sm:text-4xl font-bold text-duna-dark">Chọn cơ sở &amp; Phòng</h2>
+      <p class="mt-2 text-duna-taupe text-xs sm:text-sm">
+        Giờ thêm ngoài combo đồng giá <strong class="text-duna-dark">70k/1h</strong>.
+      </p>
+    </div>
 
-Phụ thu giờ thêm: 70k/1h
-Đặt phòng này ngay Đóng
-DUNA homestay
-Không gian nghỉ dưỡng riêng tư, ấm áp và check-in tự động 24/7 ngay trung tâm thành phố Đà Nẵng.
-Hệ thống cơ sở
-CS1: 96 Phạm Văn Nghị, Thanh Khê, Đà Nẵng
-CS2: 24 Thanh Hải, Hải Châu, Đà Nẵng
-CS3: Đang cập nhật
-Hotline: 0329.685.286 – 0867.645.675
-Kết nối với Duna
-Google Maps Facebook → Tạo tin nhắn đặt phòng gửi Zalo/Fanpage
-© Duna Homestay Đà Nẵng. All rights reserved.
-Gọi đặt phòng
+    <div class="flex flex-wrap items-center justify-center gap-2 mb-6" role="tablist" aria-label="Bộ lọc cơ sở">
+      <button type="button" role="tab" aria-selected="true" data-filter="all" class="tab-btn bg-duna-dark text-white border border-duna-dark px-4 py-2 rounded-full text-xs font-semibold transition">
+        Tất cả (11)
+      </button>
+      <button type="button" role="tab" aria-selected="false" data-filter="cs1" class="tab-btn bg-white text-duna-dark border border-duna-border hover:border-duna-accent px-4 py-2 rounded-full text-xs font-semibold transition">
+        CS1 • Phạm Văn Nghị
+      </button>
+      <button type="button" role="tab" aria-selected="false" data-filter="cs2" class="tab-btn bg-white text-duna-dark border border-duna-border hover:border-duna-accent px-4 py-2 rounded-full text-xs font-semibold transition">
+        CS2 • Thanh Hải
+      </button>
+    </div>
+
+    <div id="roomGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3.5 sm:gap-4"></div>
+
+    <!-- Compact CS3 note -->
+    <div class="mt-5 bg-duna-sand/70 border border-dashed border-duna-taupe/50 rounded-2xl px-4 py-3.5 flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
+      <p class="text-xs sm:text-sm text-duna-dark">
+        <strong>CS3:</strong> Đang cập nhật — liên hệ <a href="tel:0867645675" class="font-bold text-duna-accent underline">0867.645.675</a> để được tư vấn.
+      </p>
+      <a href="#bang-gia-chi-tiet" class="text-xs font-bold text-duna-dark hover:text-duna-accent transition">Xem bảng giá combo ↓</a>
+    </div>
+
+    <!-- 3-column combo price tables -->
+    <div id="bang-gia-chi-tiet" class="mt-10">
+      <div class="text-center max-w-2xl mx-auto mb-5">
+        <span class="text-duna-accent font-bold text-xs uppercase tracking-widest">Minh bạch &amp; Rõ ràng</span>
+        <h3 class="mt-1 font-serif text-xl sm:text-3xl font-bold text-duna-dark">Bảng giá chi tiết theo Combo</h3>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-5">
+        <div class="bg-white rounded-2xl border border-duna-border shadow-sm overflow-hidden">
+          <div class="bg-duna-dark text-duna-cream px-4 py-3.5">
+            <span class="text-[10px] uppercase tracking-wider text-[#F3D5C1] font-semibold">CS1 • 96 Phạm Văn Nghị</span>
+            <h4 class="font-serif text-lg font-bold">Nhóm STAR &amp; CLOUD</h4>
+          </div>
+          <div class="p-4 overflow-x-auto">
+            <table class="w-full text-xs text-left">
+              <thead>
+                <tr class="border-b border-duna-border text-duna-taupe">
+                  <th class="py-1.5 pr-2 font-semibold">Combo</th>
+                  <th class="py-1.5 px-1 text-center font-semibold">T2–T5</th>
+                  <th class="py-1.5 px-1 text-center font-semibold">T6,7,CN</th>
+                  <th class="py-1.5 pl-1 text-right font-semibold">Lễ</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-duna-sand font-medium">
+                <tr><td class="py-2 pr-2 font-semibold">Combo 2H</td><td class="py-2 px-1 text-center">200k</td><td class="py-2 px-1 text-center">220k</td><td class="py-2 pl-1 text-right text-duna-accent font-bold">270k</td></tr>
+                <tr><td class="py-2 pr-2 font-semibold">Combo 3H</td><td class="py-2 px-1 text-center">250k</td><td class="py-2 px-1 text-center">280k</td><td class="py-2 pl-1 text-right text-duna-accent font-bold">330k</td></tr>
+                <tr><td class="py-2 pr-2 font-semibold">Combo 5H</td><td class="py-2 px-1 text-center">330k</td><td class="py-2 px-1 text-center">370k</td><td class="py-2 pl-1 text-right text-duna-accent font-bold">420k</td></tr>
+                <tr><td class="py-2 pr-2 font-semibold">Ngày (9h)</td><td class="py-2 px-1 text-center">430k</td><td class="py-2 px-1 text-center">450k</td><td class="py-2 pl-1 text-right text-duna-accent font-bold">550k</td></tr>
+                <tr><td class="py-2 pr-2 font-semibold">Đêm (12h)</td><td class="py-2 px-1 text-center">430k</td><td class="py-2 px-1 text-center">450k</td><td class="py-2 pl-1 text-right text-duna-accent font-bold">550k</td></tr>
+              </tbody>
+            </table>
+            <p class="mt-2.5 text-[11px] text-duna-taupe">Phụ thu giờ thêm: <strong class="text-duna-dark">70k/1h</strong></p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-duna-border shadow-sm overflow-hidden">
+          <div class="bg-duna-accent text-white px-4 py-3.5">
+            <span class="text-[10px] uppercase tracking-wider text-orange-100 font-semibold">CS1 • 96 Phạm Văn Nghị</span>
+            <h4 class="font-serif text-lg font-bold">MOON, MOUNTAIN &amp; SKY</h4>
+          </div>
+          <div class="p-4 overflow-x-auto">
+            <table class="w-full text-xs text-left">
+              <thead>
+                <tr class="border-b border-duna-border text-duna-taupe">
+                  <th class="py-1.5 pr-2 font-semibold">Combo</th>
+                  <th class="py-1.5 px-1 text-center font-semibold">T2–T5</th>
+                  <th class="py-1.5 px-1 text-center font-semibold">T6,7,CN</th>
+                  <th class="py-1.5 pl-1 text-right font-semibold">Lễ</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-duna-sand font-medium">
+                <tr><td class="py-2 pr-2 font-semibold">Combo 2H</td><td class="py-2 px-1 text-center">190k</td><td class="py-2 px-1 text-center">220k</td><td class="py-2 pl-1 text-right text-duna-accent font-bold">270k</td></tr>
+                <tr><td class="py-2 pr-2 font-semibold">Combo 3H</td><td class="py-2 px-1 text-center">230k</td><td class="py-2 px-1 text-center">260k</td><td class="py-2 pl-1 text-right text-duna-accent font-bold">310k</td></tr>
+                <tr><td class="py-2 pr-2 font-semibold">Combo 5H</td><td class="py-2 px-1 text-center">300k</td><td class="py-2 px-1 text-center">330k</td><td class="py-2 pl-1 text-right text-duna-accent font-bold">380k</td></tr>
+                <tr><td class="py-2 pr-2 font-semibold">Ngày (9h)</td><td class="py-2 px-1 text-center">400k</td><td class="py-2 px-1 text-center">430k</td><td class="py-2 pl-1 text-right text-duna-accent font-bold">530k</td></tr>
+                <tr><td class="py-2 pr-2 font-semibold">Đêm (12h)</td><td class="py-2 px-1 text-center">370k</td><td class="py-2 px-1 text-center">420k</td><td class="py-2 pl-1 text-right text-duna-accent font-bold">520k</td></tr>
+              </tbody>
+            </table>
+            <p class="mt-2.5 text-[11px] text-duna-taupe">Phụ thu giờ thêm: <strong class="text-duna-dark">70k/1h</strong></p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-duna-border shadow-sm overflow-hidden">
+          <div class="bg-duna-taupe text-white px-4 py-3.5">
+            <span class="text-[10px] uppercase tracking-wider text-duna-sand font-semibold">CS2 • 24 Thanh Hải, Hải Châu</span>
+            <h4 class="font-serif text-lg font-bold">6 Phòng (P.201 – P.303)</h4>
+          </div>
+          <div class="p-4 overflow-x-auto">
+            <table class="w-full text-xs text-left">
+              <thead>
+                <tr class="border-b border-duna-border text-duna-taupe">
+                  <th class="py-1.5 pr-2 font-semibold">Combo</th>
+                  <th class="py-1.5 px-1 text-center font-semibold">T2–T5</th>
+                  <th class="py-1.5 px-1 text-center font-semibold">T6,7,CN</th>
+                  <th class="py-1.5 pl-1 text-right font-semibold">Lễ</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-duna-sand font-medium">
+                <tr><td class="py-2 pr-2 font-semibold">Combo 2H</td><td class="py-2 px-1 text-center">200k</td><td class="py-2 px-1 text-center">220k</td><td class="py-2 pl-1 text-right text-duna-accent font-bold">270k</td></tr>
+                <tr><td class="py-2 pr-2 font-semibold">Combo 3H</td><td class="py-2 px-1 text-center">250k</td><td class="py-2 px-1 text-center">280k</td><td class="py-2 pl-1 text-right text-duna-accent font-bold">330k</td></tr>
+                <tr><td class="py-2 pr-2 font-semibold">Combo 5H</td><td class="py-2 px-1 text-center">330k</td><td class="py-2 px-1 text-center">370k</td><td class="py-2 pl-1 text-right text-duna-accent font-bold">420k</td></tr>
+                <tr><td class="py-2 pr-2 font-semibold">Ngày (9h)</td><td class="py-2 px-1 text-center">420k</td><td class="py-2 px-1 text-center">450k</td><td class="py-2 pl-1 text-right text-duna-accent font-bold">550k</td></tr>
+                <tr><td class="py-2 pr-2 font-semibold">Đêm (12h)</td><td class="py-2 px-1 text-center">390k</td><td class="py-2 px-1 text-center">430k</td><td class="py-2 pl-1 text-right text-duna-accent font-bold">530k</td></tr>
+              </tbody>
+            </table>
+            <p class="mt-2.5 text-[11px] text-duna-taupe">Phụ thu giờ thêm: <strong class="text-duna-dark">70k/1h</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== COMPACT AMENITIES ===================== -->
+  <section id="tien-ich" class="py-12 sm:py-16 bg-duna-sand/70 border-y border-duna-border">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-8">
+        <span class="text-duna-accent font-bold text-xs uppercase tracking-widest">Trải nghiệm trọn vẹn</span>
+        <h2 class="mt-1 font-serif text-2xl sm:text-4xl font-bold text-duna-dark">Tiện ích nổi bật</h2>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3.5 sm:gap-4">
+        <div class="bg-white rounded-2xl p-4 border border-duna-border text-center">
+          <h3 class="font-bold text-sm text-duna-dark">Netflix &amp; Máy chiếu</h3>
+          <p class="text-xs text-duna-taupe mt-1">Xem phim màn lớn</p>
+        </div>
+        <div class="bg-white rounded-2xl p-4 border border-duna-border text-center">
+          <h3 class="font-bold text-sm text-duna-dark">Check-in tự động 24/7</h3>
+          <p class="text-xs text-duna-taupe mt-1">Riêng tư, chủ động</p>
+        </div>
+        <div class="bg-white rounded-2xl p-4 border border-duna-border text-center">
+          <h3 class="font-bold text-sm text-duna-dark">WiFi mạnh &amp; Máy lạnh</h3>
+          <p class="text-xs text-duna-taupe mt-1">Mát mẻ, ổn định</p>
+        </div>
+        <div class="bg-white rounded-2xl p-4 border border-duna-border text-center">
+          <h3 class="font-bold text-sm text-duna-dark">Nước &amp; Dọn hằng ngày</h3>
+          <p class="text-xs text-duna-taupe mt-1">Sạch sẽ, chu đáo</p>
+        </div>
+        <div class="col-span-2 md:col-span-4 bg-white rounded-2xl p-4 border border-duna-border text-center">
+          <h3 class="font-bold text-sm text-duna-dark">Bếp riêng tiện nghi &amp; Chỗ đậu xe miễn phí</h3>
+          <p class="text-xs text-duna-taupe mt-0.5">Trang bị tại Cơ sở 2 (24 Thanh Hải, Hải Châu).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BOOKING FORM ===================== -->
+  <section id="dat-phong" class="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+    <div class="bg-white rounded-[2rem] border border-duna-border shadow-lg overflow-hidden">
+      <div class="bg-duna-dark text-duna-cream px-6 py-6 sm:px-10 text-center">
+        <span class="text-[#F3D5C1] text-xs font-bold uppercase tracking-widest">Kiểm tra phòng trống nhanh</span>
+        <h2 class="mt-1 font-serif text-2xl sm:text-3xl font-bold">Đặt phòng tại Duna Homestay</h2>
+      </div>
+
+      <form id="bookingForm" class="p-6 sm:p-8 space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="branchSelect" class="block text-sm font-semibold text-duna-dark mb-1">Chọn cơ sở *</label>
+            <select id="branchSelect" required class="w-full rounded-xl border border-duna-border bg-duna-cream/50 px-4 py-2.5 text-sm">
+              <option value="CS1: 96 Phạm Văn Nghị, Thanh Khê">CS1: 96 Phạm Văn Nghị, Thanh Khê</option>
+              <option value="CS2: 24 Thanh Hải, Hải Châu">CS2: 24 Thanh Hải, Hải Châu</option>
+            </select>
+          </div>
+          <div>
+            <label for="roomSelect" class="block text-sm font-semibold text-duna-dark mb-1">Chọn phòng *</label>
+            <select id="roomSelect" required class="w-full rounded-xl border border-duna-border bg-duna-cream/50 px-4 py-2.5 text-sm"></select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="comboSelect" class="block text-sm font-semibold text-duna-dark mb-1">Loại combo *</label>
+            <select id="comboSelect" required class="w-full rounded-xl border border-duna-border bg-duna-cream/50 px-4 py-2.5 text-sm">
+              <option value="Combo 2H">Combo 2H</option>
+              <option value="Combo 3H">Combo 3H</option>
+              <option value="Combo 5H">Combo 5H</option>
+              <option value="Combo Ngày (9 tiếng)">Combo Ngày (9 tiếng)</option>
+              <option value="Combo Đêm (12 tiếng)">Combo Đêm (12 tiếng)</option>
+            </select>
+          </div>
+          <div>
+            <label for="guestsInput" class="block text-sm font-semibold text-duna-dark mb-1">Số người *</label>
+            <input id="guestsInput" type="number" min="1" max="6" value="2" required class="w-full rounded-xl border border-duna-border bg-duna-cream/50 px-4 py-2.5 text-sm" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="checkInInput" class="block text-sm font-semibold text-duna-dark mb-1">Check-in *</label>
+            <input id="checkInInput" type="datetime-local" required class="w-full rounded-xl border border-duna-border bg-duna-cream/50 px-4 py-2.5 text-sm" />
+          </div>
+          <div>
+            <label for="checkOutInput" class="block text-sm font-semibold text-duna-dark mb-1">Check-out *</label>
+            <input id="checkOutInput" type="datetime-local" required class="w-full rounded-xl border border-duna-border bg-duna-cream/50 px-4 py-2.5 text-sm" />
+          </div>
+        </div>
+
+        <p id="formError" class="hidden text-xs font-semibold text-red-600"></p>
+
+        <button type="submit" class="w-full bg-duna-accent hover:bg-duna-accentHover text-white font-bold py-3 rounded-xl shadow transition">
+          Tạo tin nhắn đặt phòng
+        </button>
+      </form>
+
+      <div id="bookingResult" class="hidden mx-6 mb-6 sm:mx-8 sm:mb-8 rounded-2xl bg-duna-cream border border-duna-accent/40 p-4 fade-in">
+        <textarea id="generatedMessage" rows="7" readonly class="w-full rounded-xl border border-duna-border bg-white p-3 text-xs sm:text-sm font-medium"></textarea>
+        <div class="mt-3 flex items-center gap-3">
+          <button type="button" id="copyMsgBtn" class="bg-duna-dark hover:bg-duna-accent text-white text-xs sm:text-sm font-bold px-5 py-2 rounded-full transition">
+            Sao chép tin nhắn
+          </button>
+          <span id="copyStatus" class="hidden text-xs font-bold text-emerald-700">✓ Đã sao chép!</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PRICE MODAL ===================== -->
+  <div id="priceModal" role="dialog" aria-modal="true" aria-labelledby="modalRoomName" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full overflow-hidden shadow-2xl fade-in">
+      <div class="bg-duna-dark text-white px-6 py-4 flex items-center justify-between">
+        <div>
+          <span id="modalBranch" class="text-[11px] uppercase tracking-wider text-[#F3D5C1] font-semibold"></span>
+          <h3 id="modalRoomName" class="font-serif text-xl font-bold"></h3>
+        </div>
+        <button id="closeModalBtn" type="button" class="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center text-white" aria-label="Đóng">✕</button>
+      </div>
+      <div class="p-5 sm:p-6">
+        <table class="w-full text-xs sm:text-sm text-left">
+          <thead>
+            <tr class="border-b border-duna-border text-duna-taupe">
+              <th class="py-2 font-semibold">Combo</th>
+              <th class="py-2 text-center font-semibold">T2–T5</th>
+              <th class="py-2 text-center font-semibold">T6,7,CN</th>
+              <th class="py-2 text-right font-semibold">Lễ</th>
+            </tr>
+          </thead>
+          <tbody id="modalPriceBody" class="divide-y divide-duna-sand font-medium"></tbody>
+        </table>
+        <p class="mt-3 text-xs text-duna-taupe">Phụ thu giờ thêm: <strong class="text-duna-dark">70k/1h</strong></p>
+        <div class="mt-5 flex gap-3">
+          <button id="modalBookBtn" type="button" class="flex-1 bg-duna-accent hover:bg-duna-accentHover text-white font-bold text-sm py-3 rounded-xl transition">Đặt phòng này</button>
+          <button id="modalCloseFooter" type="button" class="px-5 py-3 rounded-xl border border-duna-border text-duna-dark font-semibold text-sm hover:bg-duna-sand transition">Đóng</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== COMPACT FOOTER ===================== -->
+  <footer id="lien-he" class="bg-duna-dark text-duna-sand py-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-sm">
+      <div>
+        <div class="flex items-baseline gap-1.5">
+          <span class="font-sans text-2xl font-extrabold text-white">DUNA</span>
+          <span class="font-serif italic text-lg text-[#F3D5C1]">homestay</span>
+        </div>
+        <p class="mt-2 text-duna-sand/80">Check-in tự động 24/7 tại trung tâm Đà Nẵng.</p>
+      </div>
+      <div class="space-y-1.5">
+        <p><strong class="text-[#F3D5C1]">CS1:</strong> 96 Phạm Văn Nghị, Thanh Khê</p>
+        <p><strong class="text-[#F3D5C1]">CS2:</strong> 24 Thanh Hải, Hải Châu</p>
+        <p><strong class="text-[#F3D5C1]">Hotline:</strong> 0329.685.286 – 0867.645.675</p>
+      </div>
+      <div class="flex flex-col gap-1.5">
+        <a href="https://www.facebook.com/search/top?q=Duna%20Homestay%20%C4%90%C3%A0%20N%E1%BA%B5ng" target="_blank" rel="noopener noreferrer" class="hover:text-white">→ Fanpage Facebook Duna Homestay</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=96+Ph%E1%BA%A1m+V%C4%83n+Ngh%E1%BB%8B%2C+Thanh+Kh%C3%AA%2C+%C4%90%C3%A0+N%E1%BA%B5ng" target="_blank" rel="noopener noreferrer" class="hover:text-white">→ Google Maps CS1</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=24+Thanh+H%E1%BA%A3i%2C+H%E1%BA%A3i+Ch%C3%A2u%2C+%C4%90%C3%A0+N%E1%BA%B5ng" target="_blank" rel="noopener noreferrer" class="hover:text-white">→ Google Maps CS2</a>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto mt-8 pt-5 border-t border-white/10 text-center text-xs text-duna-sand/70">
+      © <span id="yearNow"></span> Duna Homestay Đà Nẵng.
+    </div>
+  </footer>
+
+  <!-- ONLY TWO SMALL FIXED CIRCULAR BUTTONS ON THE RIGHT SIDE -->
+  <div class="fixed right-3.5 bottom-5 z-40 flex flex-col gap-2.5">
+    <a
+      href="https://www.facebook.com/search/top?q=Duna%20Homestay%20%C4%90%C3%A0%20N%E1%BA%B5ng"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Facebook Duna Homestay"
+      title="Facebook"
+      class="w-11 h-11 rounded-full bg-[#1877F2] hover:brightness-110 text-white shadow-lg flex items-center justify-center transition active:scale-95"
+    >
+      <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M13.5 22v-8.2h2.7l.4-3.2h-3.1V8.6c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.5v3.2h2.8V22h3.2z" />
+      </svg>
+    </a>
+    <a
+      href="https://www.google.com/maps/search/?api=1&query=96+Ph%E1%BA%A1m+V%C4%83n+Ngh%E1%BB%8B%2C+Thanh+Kh%C3%AA%2C+%C4%90%C3%A0+N%E1%BA%B5ng"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Google Maps Duna Homestay"
+      title="Google Maps"
+      class="w-11 h-11 rounded-full bg-duna-dark hover:bg-duna-accent text-white border border-white/20 shadow-lg flex items-center justify-center transition active:scale-95"
+    >
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.686 7-12a7 7 0 10-14 0c0 6.314 7 12 7 12z" />
+        <circle cx="12" cy="9" r="2.5" />
+      </svg>
+    </a>
+  </div>
+
+  <script>
+    document.getElementById('yearNow').textContent = new Date().getFullYear();
+
+    const priceTables = {
+      cs1_star_cloud: [
+        { combo: 'Combo 2H', weekday: '200k', weekend: '220k', holiday: '270k' },
+        { combo: 'Combo 3H', weekday: '250k', weekend: '280k', holiday: '330k' },
+        { combo: 'Combo 5H', weekday: '330k', weekend: '370k', holiday: '420k' },
+        { combo: 'Ngày (9 tiếng)', weekday: '430k', weekend: '450k', holiday: '550k' },
+        { combo: 'Đêm (12 tiếng)', weekday: '430k', weekend: '450k', holiday: '550k' },
+      ],
+      cs1_neon: [
+        { combo: 'Combo 2H', weekday: '190k', weekend: '220k', holiday: '270k' },
+        { combo: 'Combo 3H', weekday: '230k', weekend: '260k', holiday: '310k' },
+        { combo: 'Combo 5H', weekday: '300k', weekend: '330k', holiday: '380k' },
+        { combo: 'Ngày (9 tiếng)', weekday: '400k', weekend: '430k', holiday: '530k' },
+        { combo: 'Đêm (12 tiếng)', weekday: '370k', weekend: '420k', holiday: '520k' },
+      ],
+      cs2_all: [
+        { combo: 'Combo 2H', weekday: '200k', weekend: '220k', holiday: '270k' },
+        { combo: 'Combo 3H', weekday: '250k', weekend: '280k', holiday: '330k' },
+        { combo: 'Combo 5H', weekday: '330k', weekend: '370k', holiday: '420k' },
+        { combo: 'Ngày (9 tiếng)', weekday: '420k', weekend: '450k', holiday: '550k' },
+        { combo: 'Đêm (12 tiếng)', weekday: '390k', weekend: '430k', holiday: '530k' },
+      ]
+    };
+
+    const rooms = [
+      { id: 'STAR', name: 'STAR', branch: 'cs1', branchShort: 'CS1', branchLabel: 'CS1 • 96 Phạm Văn Nghị', branchValue: 'CS1: 96 Phạm Văn Nghị, Thanh Khê', priceKey: 'cs1_star_cloud', fromPrice: '200k', tags: ['Bồn tắm', 'Cửa sổ'], img: 'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80' },
+      { id: 'CLOUD', name: 'CLOUD', branch: 'cs1', branchShort: 'CS1', branchLabel: 'CS1 • 96 Phạm Văn Nghị', branchValue: 'CS1: 96 Phạm Văn Nghị, Thanh Khê', priceKey: 'cs1_star_cloud', fromPrice: '200k', tags: ['Bồn tắm', 'Cửa sổ'], img: 'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=80' },
+      { id: 'MOUNTAIN', name: 'MOUNTAIN', branch: 'cs1', branchShort: 'CS1', branchLabel: 'CS1 • 96 Phạm Văn Nghị', branchValue: 'CS1: 96 Phạm Văn Nghị, Thanh Khê', priceKey: 'cs1_neon', fromPrice: '190k', tags: ['Neon hồng', 'Netflix'], img: 'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80' },
+      { id: 'MOON', name: 'MOON', branch: 'cs1', branchShort: 'CS1', branchLabel: 'CS1 • 96 Phạm Văn Nghị', branchValue: 'CS1: 96 Phạm Văn Nghị, Thanh Khê', priceKey: 'cs1_neon', fromPrice: '190k', tags: ['Neon xanh', 'Máy chiếu'], img: 'https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=800&q=80' },
+      { id: 'SKY', name: 'SKY', branch: 'cs1', branchShort: 'CS1', branchLabel: 'CS1 • 96 Phạm Văn Nghị', branchValue: 'CS1: 96 Phạm Văn Nghị, Thanh Khê', priceKey: 'cs1_neon', fromPrice: '190k', tags: ['Đèn trần', 'Sofa'], img: 'https://images.unsplash.com/photo-1617325247661-675ab4b64ae2?auto=format&fit=crop&w=800&q=80' },
+      { id: 'P.302', name: 'P.302', branch: 'cs2', branchShort: 'CS2', branchLabel: 'CS2 • 24 Thanh Hải', branchValue: 'CS2: 24 Thanh Hải, Hải Châu', priceKey: 'cs2_all', fromPrice: '200k', tags: ['Bếp riêng', 'Đậu xe'], img: 'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=80' },
+      { id: 'P.301', name: 'P.301', branch: 'cs2', branchShort: 'CS2', branchLabel: 'CS2 • 24 Thanh Hải', branchValue: 'CS2: 24 Thanh Hải, Hải Châu', priceKey: 'cs2_all', fromPrice: '200k', tags: ['Bếp riêng', '24/7'], img: 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80' },
+      { id: 'P.303', name: 'P.303', branch: 'cs2', branchShort: 'CS2', branchLabel: 'CS2 • 24 Thanh Hải', branchValue: 'CS2: 24 Thanh Hải, Hải Châu', priceKey: 'cs2_all', fromPrice: '200k', tags: ['Bếp riêng', 'Đậu xe'], img: 'https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=800&q=80' },
+      { id: 'P.202', name: 'P.202', branch: 'cs2', branchShort: 'CS2', branchLabel: 'CS2 • 24 Thanh Hải', branchValue: 'CS2: 24 Thanh Hải, Hải Châu', priceKey: 'cs2_all', fromPrice: '200k', tags: ['Bếp riêng', '24/7'], img: 'https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=800&q=80' },
+      { id: 'P.203', name: 'P.203', branch: 'cs2', branchShort: 'CS2', branchLabel: 'CS2 • 24 Thanh Hải', branchValue: 'CS2: 24 Thanh Hải, Hải Châu', priceKey: 'cs2_all', fromPrice: '200k', tags: ['Bếp riêng', 'Đậu xe'], img: 'https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=800&q=80' },
+      { id: 'P.201', name: 'P.201', branch: 'cs2', branchShort: 'CS2', branchLabel: 'CS2 • 24 Thanh Hải', branchValue: 'CS2: 24 Thanh Hải, Hải Châu', priceKey: 'cs2_all', fromPrice: '200k', tags: ['Bếp riêng', 'Sofa'], img: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80' }
+    ];
+
+    const roomGrid = document.getElementById('roomGrid');
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const branchSelect = document.getElementById('branchSelect');
+    const roomSelect = document.getElementById('roomSelect');
+
+    function renderRooms(filter = 'all') {
+      const filtered = filter === 'all' ? rooms : rooms.filter(r => r.branch === filter);
+      roomGrid.innerHTML = filtered.map(room => `
+        <article class="bg-white rounded-2xl overflow-hidden border border-duna-border shadow-sm flex flex-col fade-in">
+          <div class="relative aspect-[16/10] overflow-hidden bg-duna-sand">
+            <img src="${room.img}" onerror="this.src='https://placehold.co/600x400/8C7A6B/FDF8F3?text=${encodeURIComponent(room.name)}'" alt="Phòng ${room.name}" class="w-full h-full object-cover" />
+            <span class="absolute top-2 left-2 bg-duna-dark/85 text-duna-cream text-[10px] font-bold px-2 py-0.5 rounded-full">${room.branchShort}</span>
+          </div>
+          <div class="p-3 flex-1 flex flex-col">
+            <div class="flex items-baseline justify-between gap-1">
+              <h3 class="font-serif text-base sm:text-lg font-bold text-duna-dark truncate">${room.name}</h3>
+              <span class="text-[11px] font-bold text-duna-accent shrink-0">${room.fromPrice}</span>
+            </div>
+            <div class="mt-1.5 flex flex-wrap gap-1">
+              ${room.tags.map(t => `<span class="bg-duna-sand text-duna-dark text-[10px] px-2 py-0.5 rounded-full">${t}</span>`).join('')}
+            </div>
+            <div class="mt-auto pt-2.5 flex gap-1.5">
+              <button type="button" data-open-modal="${room.id}" class="flex-1 bg-duna-cream hover:bg-duna-sand text-duna-dark border border-duna-border text-[11px] font-bold py-1.5 rounded-lg">Giá</button>
+              <button type="button" data-book-room="${room.id}" class="bg-duna-dark hover:bg-duna-accent text-white text-[11px] font-bold px-3 py-1.5 rounded-lg">Đặt</button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    roomGrid.addEventListener('click', (e) => {
+      const m = e.target.closest('[data-open-modal]');
+      if (m) return openPriceModal(m.dataset.openModal);
+      const b = e.target.closest('[data-book-room]');
+      if (b) return selectRoomAndScroll(b.dataset.bookRoom);
+    });
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabBtns.forEach(b => {
+          b.setAttribute('aria-selected', 'false');
+          b.classList.remove('bg-duna-dark', 'text-white', 'border-duna-dark');
+          b.classList.add('bg-white', 'text-duna-dark', 'border-duna-border');
+        });
+        btn.setAttribute('aria-selected', 'true');
+        btn.classList.add('bg-duna-dark', 'text-white', 'border-duna-dark');
+        btn.classList.remove('bg-white', 'text-duna-dark', 'border-duna-border');
+        renderRooms(btn.dataset.filter);
+      });
+    });
+
+    function populateRoomSelect() {
+      const key = branchSelect.value.startsWith('CS1') ? 'cs1' : 'cs2';
+      roomSelect.innerHTML = rooms.filter(r => r.branch === key).map(r => `<option value="${r.name}">${r.name}</option>`).join('');
+    }
+    branchSelect.addEventListener('change', populateRoomSelect);
+
+    function selectRoomAndScroll(roomId) {
+      const room = rooms.find(r => r.id === roomId);
+      if (!room) return;
+      branchSelect.value = room.branchValue;
+      populateRoomSelect();
+      roomSelect.value = room.name;
+      document.getElementById('dat-phong').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    const priceModal = document.getElementById('priceModal');
+    let currentModalRoomId = null;
+
+    function openPriceModal(roomId) {
+      const room = rooms.find(r => r.id === roomId);
+      if (!room) return;
+      currentModalRoomId = roomId;
+      document.getElementById('modalBranch').textContent = room.branchLabel;
+      document.getElementById('modalRoomName').textContent = `Phòng ${room.name}`;
+      document.getElementById('modalPriceBody').innerHTML = priceTables[room.priceKey].map(row => `
+        <tr>
+          <td class="py-2 font-semibold text-duna-dark">${row.combo}</td>
+          <td class="py-2 text-center">${row.weekday}</td>
+          <td class="py-2 text-center">${row.weekend}</td>
+          <td class="py-2 text-right text-duna-accent font-bold">${row.holiday}</td>
+        </tr>
+      `).join('');
+      priceModal.classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+    }
+
+    function closePriceModal() {
+      priceModal.classList.add('hidden');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    document.getElementById('closeModalBtn').addEventListener('click', closePriceModal);
+    document.getElementById('modalCloseFooter').addEventListener('click', closePriceModal);
+    document.getElementById('modalBookBtn').addEventListener('click', () => {
+      closePriceModal();
+      if (currentModalRoomId) selectRoomAndScroll(currentModalRoomId);
+    });
+    priceModal.addEventListener('click', (e) => { if (e.target === priceModal) closePriceModal(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !priceModal.classList.contains('hidden')) closePriceModal(); });
+
+    function formatDateTime(val) {
+      const d = new Date(val);
+      if (isNaN(d.getTime())) return val;
+      const pad = n => String(n).padStart(2, '0');
+      return `${pad(d.getHours())}:${pad(d.getMinutes())} ngày ${pad(d.getDate())}/${pad(d.getMonth() + 1)}/${d.getFullYear()}`;
+    }
+
+    const bookingForm = document.getElementById('bookingForm');
+    const formError = document.getElementById('formError');
+    const bookingResult = document.getElementById('bookingResult');
+    const generatedMessage = document.getElementById('generatedMessage');
+    const copyMsgBtn = document.getElementById('copyMsgBtn');
+    const copyStatus = document.getElementById('copyStatus');
+
+    bookingForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const inVal = document.getElementById('checkInInput').value;
+      const outVal = document.getElementById('checkOutInput').value;
+      if (new Date(outVal) <= new Date(inVal)) {
+        formError.textContent = 'Giờ Check-out phải sau giờ Check-in.';
+        formError.classList.remove('hidden');
+        return;
+      }
+      formError.classList.add('hidden');
+      generatedMessage.value =
+        `Dạ Duna Homestay ơi, mình muốn kiểm tra phòng trống:\n` +
+        `• Cơ sở: ${branchSelect.value}\n` +
+        `• Phòng: ${roomSelect.value}\n` +
+        `• Combo: ${document.getElementById('comboSelect').value}\n` +
+        `• Check-in: ${formatDateTime(inVal)}\n` +
+        `• Check-out: ${formatDateTime(outVal)}\n` +
+        `• Số người: ${document.getElementById('guestsInput').value}`;
+      copyStatus.classList.add('hidden');
+      bookingResult.classList.remove('hidden');
+      bookingResult.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+
+    copyMsgBtn.addEventListener('click', async () => {
+      const text = generatedMessage.value;
+      let ok = false;
+      if (navigator.clipboard && window.isSecureContext) {
+        try { await navigator.clipboard.writeText(text); ok = true; } catch (_) {}
+      }
+      if (!ok) {
+        generatedMessage.select();
+        generatedMessage.setSelectionRange(0, 99999);
+        try { ok = document.execCommand('copy'); } catch (_) {}
+      }
+      copyStatus.textContent = ok ? '✓ Đã sao chép!' : 'Sao chép thủ công nhé';
+      copyStatus.classList.remove('hidden');
+      setTimeout(() => copyStatus.classList.add('hidden'), 2500);
+    });
+
+    renderRooms('all');
+    populateRoomSelect();
+  </script>
+</body>
+</html>
